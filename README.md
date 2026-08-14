@@ -70,7 +70,7 @@
 #### 1. Clone the repository
 
 ```bash
-git clone https://github.com/zishaneqbal/bank-management-system.git
+git clone https://github.com/zishaneqbal/Bank_management_system.git
 cd "Bank Management System"
 ```
 
