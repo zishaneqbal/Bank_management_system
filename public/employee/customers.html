@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Management - BankPro</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Dashboard Header -->
+        <div class="dashboard-header">
+            <div class="container">
+                <div class="logo">BankPro</div>
+                <div class="user-info">
+                    <span class="name">Loading...</span>
+                    <button class="logout-btn" onclick="logout()">
+                        <i class="fas fa-sign-out-alt"></i> Logout
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sidebar Navigation -->
+        <div class="dashboard-container">
+            <div class="dashboard-sidebar">
+                <ul class="nav-list">
+                    <li><a href="/employee/dashboard"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                    <li><a href="/employee/customers" class="active"><i class="fas fa-users"></i> Customer Management</a></li>
+                    <li><a href="/employee/accounts"><i class="fas fa-piggy-bank"></i> Account Management</a></li>
+                    <li><a href="/employee/transactions"><i class="fas fa-history"></i> Transactions</a></li>
+                    <li><a href="/employee/loans"><i class="fas fa-chart-line"></i> Loan Management</a></li>
+                    <li><a href="/employee/cards"><i class="fas fa-credit-card"></i> Card Management</a></li>
+                </ul>
+            </div>
+
+            <!-- Main Content -->
+            <div class="dashboard-main">
+                <div id="alertContainer"></div>
+
+                <!-- Create Customer Form -->
+                <div class="card full-width">
+                    <h3><i class="fas fa-user-plus"></i> Create New Customer</h3>
+                    <form id="createCustomerForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="newUsername">Username *</label>
+                                <input type="text" id="newUsername" required placeholder="Enter username">
+                            </div>
+                            <div class="form-group">
+                                <label for="newPassword">Password *</label>
+                                <input type="password" id="newPassword" required placeholder="Enter password">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="newFullName">Full Name *</label>
+                                <input type="text" id="newFullName" required placeholder="Enter full name">
+                            </div>
+                            <div class="form-group">
+                                <label for="newEmail">Email *</label>
+                                <input type="email" id="newEmail" required placeholder="Enter email">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="newPhone">Phone</label>
+                                <input type="tel" id="newPhone" placeholder="Enter phone number">
+                            </div>
+                            <div class="form-group">
+                                <label for="newAccountType">Account Type</label>
+                                <select id="newAccountType">
+                                    <option value="savings">Savings</option>
+                                    <option value="checking">Checking</option>
+                                    <option value="business">Business</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="newAddress">Address</label>
+                            <textarea id="newAddress" rows="2" placeholder="Enter address"></textarea>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="newDateOfBirth">Date of Birth</label>
+                                <input type="date" id="newDateOfBirth">
+                            </div>
+                            <div class="form-group">
+                                <label for="newIdProofType">ID Proof Type</label>
+                                <select id="newIdProofType">
+                                    <option value="">Select ID Proof</option>
+                                    <option value="Aadhar">Aadhar</option>
+                                    <option value="PAN">PAN</option>
+                                    <option value="Passport">Passport</option>
+                                    <option value="Driving License">Driving License</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="newIdProofNumber">ID Proof Number</label>
+                            <input type="text" id="newIdProofNumber" placeholder="Enter ID proof number">
+                        </div>
+
+                        <button type="submit" id="createCustomerBtn" class="btn btn-primary" style="width: 100%;">
+                            <i class="fas fa-user-plus"></i> Create Customer
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Customers List -->
+                <div class="card full-width">
+                    <h3><i class="fas fa-users"></i> All Customers</h3>
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Username</th>
+                                    <th>Full Name</th>
+                                    <th>Email</th>
+                                    <th>Phone</th>
+                                    <th>Member Since</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="customersTableBody">
+                                <tr><td colspan="7" style="text-align: center;">Loading...</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Customer Details Modal -->
+    <div id="customerModal" class="modal">
+        <div class="modal-content">
+            <!-- Content loaded dynamically -->
+        </div>
+    </div>
+
+    <script src="/js/main.js"></script>
+    <script src="/js/employee.js"></script>
+</body>
+</html>

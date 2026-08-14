@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Management System</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-university"></i>
+                <span>BankPro</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#features" class="active">Features</a>
+                <a href="/about">About</a>
+                <a href="/contact">Contact</a>
+                <a href="/customer/login" class="btn btn-sm btn-outline">Customer Login</a>
+                <a href="/employee/login" class="btn btn-sm btn-outline">Employee Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Welcome to BankPro</h1>
+            <p>A secure and powerful system Built on trust</p>
+            <div class="btn-group">
+                <a href="/customer/login" class="btn btn-primary">Customer Portal</a>
+                <a href="/employee/login" class="btn btn-secondary">Employee Portal</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2>Key Features</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <i class="fas fa-user-shield"></i>
+                    <h3>Secure Authentication</h3>
+                    <p>Role-based access control with secure session management and bcrypt password hashing for both customers and employees.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-exchange-alt"></i>
+                    <h3>Fund Transfers</h3>
+                    <p>Secure fund transfers between accounts with real-time balance updates and transaction logging.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-history"></i>
+                    <h3>Transaction History</h3>
+                    <p>Complete transaction history with detailed records, filtering, and export capabilities.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-piggy-bank"></i>
+                    <h3>Account Management</h3>
+                    <p>Full CRUD operations for accounts including savings, checking, and business account types.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Loan Management</h3>
+                    <p>Apply for loans, track applications, and manage loan statuses with interest calculations.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-cog"></i>
+                    <h3>Employee Operations</h3>
+                    <p>Comprehensive employee portal for managing customers, accounts, transactions, loans, and cards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h4>BankPro</h4>
+                    <p>A comprehensive web-based bank management system with separate portals for customers and bank employees.</p>
+                </div>
+                <div>
+                    <h4>Customer Portal</h4>
+                    <ul>
+                        <li><a href="/customer/login">Login</a></li>
+                        <li><a href="/customer/register">Register</a></li>
+                        <li><a href="/customer/dashboard">Dashboard</a></li>
+                        <li><a href="/customer/transfer">Fund Transfer</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Employee Portal</h4>
+                    <ul>
+                        <li><a href="/employee/login">Login</a></li>
+                        <li><a href="/employee/dashboard">Dashboard</a></li>
+                        <li><a href="/employee/customers">Customer Management</a></li>
+                        <li><a href="/employee/accounts">Account Management</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="/about">About</a></li>
+                        <li><a href="/contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 BankPro. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>
